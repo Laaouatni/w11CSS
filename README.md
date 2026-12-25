@@ -14,6 +14,12 @@ The project has received a lot of stars, which tells me that the original versio
 
 ## What this project is
 
+
+
+https://github.com/user-attachments/assets/8daa24aa-d6be-4b06-beac-58fff38fe714
+
+
+
 This is a visual, interactive desktop-style recreation inspired by Windows 11. It runs in a web browser and uses local HTML, CSS, JavaScript, and image/video assets. It is not Windows, an operating system, or a full desktop environment; the interface imitates selected desktop interactions.
 
 The repository is deliberately small: `index.html` contains the interface, `style.css` provides the visual design and animations, and `script.js` wires up the interactions. No framework, package manager, or build step is required.
