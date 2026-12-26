@@ -1,4 +1,5 @@
 # Windows 11 CSS
+![Repository views](https://visitor-badge.laobi.icu/badge?page_id=Laaouatni/w11CSS)
 
 **A browser-based Windows 11-inspired desktop UI built with HTML, CSS, and vanilla JavaScript.**
 
